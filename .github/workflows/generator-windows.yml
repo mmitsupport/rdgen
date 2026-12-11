@@ -406,7 +406,7 @@ jobs:
         with:
           version: ${{ env.LLVM_VERSION }}
 
-- name: Install flutter
+      - name: Install flutter
         id: flutter
         uses: subosito/flutter-action@v2
         with:
